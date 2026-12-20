@@ -1,0 +1,44 @@
+ui:UI.Pingle.Controls.MarkerNavigation	标记
+ui:UI.Pingle.Controls.Scale	缩放
+ui:UI.Pingle.Controls.Navigation	导航
+ui:UI.Pingle.Controls.ThoughtsNavigation	思绪
+ui:UI.Pingle.Controls.ActSelect	幕
+ui:UI.Pingle.Controls.SelectLockpick	选择开锁器
+ui:UI.Pingle.Controls.SelectScalpel	选择手术刀
+ui:UI.Pingle.Controls.AutopsyWindowSelect	物品栏/病人
+ui:UI.Pingle.Controls.CellNavigation	单元格导航
+ui:UI.Pingle.Controls.BlockNavigation	区块导航
+ui:UI.Pingle.Controls.AdministerMedicine	给药
+ui:UI.Pingle.Controls.InventorySelect	物品栏选择
+ui:UI.Pingle.Controls.ContextMenu	上下文菜单
+ui:UI.Pingle.Controls.InventoryCraft	物品栏/制作
+ui:UI.Pingle.Controls.NavigationSelectHerb	导航/选择草药
+ui:UI.Pingle.Controls.NavigationSelect	导航/选择
+ui:UI.Pingle.Controls.SlotNavigation	槽位导航
+ui:UI.Pingle.Controls.SelectInventory	选择物品栏
+ui:UI.Pingle.Controls.WeaponSelect	武器选择
+ui:UI.Pingle.Controls.OperateOrgan	操作
+ui:UI.Pingle.Controls.TakeOrgan	拿取
+ui:UI.Pingle.Controls.SelectThing	选择物品
+ui:UI.Pingle.Controls.Sort	整理物品
+ui:UI.Pingle.Controls.Navigation+Change	导航/更改数值
+ui:UI.Pingle.Controls.GlyphNavigation	症状导航
+ui:UI.Pingle.Controls.Unlock	解锁
+ui:ActionGroup.BackButton	上一个玩家菜单
+ui:UI.Pingle.KeyMaps.ChangeKeyMap	手柄
+ui:UI.Pingle.PresetA	预设 A
+ui:UI.Pingle.PresetB	预设 B
+ui:UI.Pingle.PresetC	预设 C
+ui:Tooltip.PlayAsUser	以 {0} 的身份游玩 
+ui:Tooltip.ChangeUser	切换玩家
+ui:UI.Pingle.XboxLive	开始游玩前，请登录你的 Xbox Live 账户
+ui:UI.Pingle.Label.XboxLive	Xbox Live
+ui:UI.Pingle.Xbox.Joystick	手柄已断开连接。请连接手柄后游玩
+ui:UI.Pingle.Xbox.Keyboard	键盘
+ui:UI.Pingle.Xbox.Restart	选择其他档案后，游戏将重新启动！
+ui:UI.Menu.Main.Settings.Language.English	英语
+ui:UI.Menu.Main.Settings.Language.Russian	俄语
+ui:UI.Menu.Main.Settings.Language.Portuguese	葡萄牙语
+ui:UI.Menu.Main.Settings.Language.ChineseSimplified	简体中文
+ui:ActionGroup.Autopsy	尸检
+ui:GameActionType.Autopsy	尸检

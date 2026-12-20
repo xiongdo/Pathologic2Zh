@@ -1,0 +1,88 @@
+{
+  "ui": {
+    "returncode": 0,
+    "ui_effective_entries": 694,
+    "translated_entries_supplied": 694,
+    "valid_entries": 694,
+    "missing_entries": 0,
+    "errors": 0,
+    "warnings": 5,
+    "output_tail": "WARNING: ui:UI.Menu.Main.Settings.Graphics.SSR: target is identical to source\nWARNING: ui:UI.Pingle.Label.XboxLive: target is identical to source\nWARNING: ui:UI.Menu.Main.Settings.Language.ChineseSimplified: target is identical to source"
+  },
+  "vm": {
+    "args": [
+      "vm",
+      "--missing",
+      "1"
+    ],
+    "returncode": 0,
+    "targets_supplied": 21940,
+    "valid_entries": 21940,
+    "missing_entries": 0,
+    "errors": 0,
+    "warnings": 28,
+    "output_tail": "WARNING: vm:PathologicSandbox:6192355000474551: target core is identical to source\nWARNING: vm:PathologicSandbox:6192355000495292: target core is identical to source\nWARNING: vm:PathologicSandbox:6192355000738251: target core is identical to source\n... and 18 more warnings"
+  },
+  "subtitles": {
+    "args": [
+      "subtitles",
+      "--missing",
+      "1"
+    ],
+    "returncode": 0,
+    "targets_supplied": 2480,
+    "valid_entries": 2480,
+    "missing_entries": 0,
+    "errors": 0,
+    "warnings": 0,
+    "output_tail": "Valid entries: 2480\nMissing entries: 0\nErrors: 0\nWarnings: 0"
+  },
+  "charset": {
+    "characters": 3107,
+    "sha256": "f344955ffe51ba60809f9c35b2111f0f19102f6dab6865a4ad54505c6acc7d12"
+  },
+  "font_report": [
+    "font=Pathologic2_NotoSansSC_Regular_SDF",
+    "asset=Assets/Pathologic2/Fonts/Pathologic2_NotoSansSC_Regular_SDF.asset",
+    "charsInput=3107",
+    "charactersAdded=3107",
+    "glyphs=3107",
+    "atlases=5",
+    "atlas[0]=Pathologic2_NotoSansSC_Regular_SDF Atlas 2048x2048 Alpha8",
+    "atlas[1]=Pathologic2_NotoSansSC_Regular_SDF Atlas 1 2048x2048 Alpha8",
+    "atlas[2]=Pathologic2_NotoSansSC_Regular_SDF Atlas 2 2048x2048 Alpha8",
+    "atlas[3]=Pathologic2_NotoSansSC_Regular_SDF Atlas 3 2048x2048 Alpha8",
+    "atlas[4]=Pathologic2_NotoSansSC_Regular_SDF Atlas 4 2048x2048 Alpha8",
+    "mode=Static",
+    "allCharactersAdded=True",
+    "missing=-",
+    "bundle=E:\\SteamLibrary\\steamapps\\common\\Pathologic\\TMPFont\\AssetBundles\\pathologic2_zh_font",
+    "bundleSize=6697754"
+  ],
+  "installed_files": {
+    "count": 9,
+    "missing": [],
+    "mismatch": []
+  },
+  "zip": {
+    "size": 6848252,
+    "sha256": "8151a2536abf7a2e5afea6bef9e7429058023734e3d701c1085405b16148ed1a",
+    "entries": 17,
+    "testzip": null
+  },
+  "language_lists": {
+    "Languages.txt": 1,
+    "Subtitles.txt": 1,
+    "All.txt": 1,
+    "Replicas.txt": 0
+  },
+  "language_labels": {
+    "English.txt": 1,
+    "Russian.txt": 1,
+    "Portuguese.txt": 1,
+    "ChineseSimplified.txt": 1
+  },
+  "player_settings_currently_matches_original_backup": false,
+  "plugin_uses_bepinex": false,
+  "errors": []
+}

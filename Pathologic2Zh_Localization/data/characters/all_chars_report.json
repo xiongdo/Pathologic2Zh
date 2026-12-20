@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "ui_values": 694,
+    "vm_values": {
+      "MarbleNest": 4217,
+      "PathologicHaruspexIntro": 535,
+      "PathologicPlagueIntro": 541,
+      "PathologicSandbox": 21017
+    },
+    "subtitle_values": 3411
+  },
+  "characters": 3107,
+  "ascii": 95,
+  "non_ascii": 3012,
+  "categories": {
+    "Ll": 47,
+    "Lo": 2952,
+    "Lu": 41,
+    "Nd": 10,
+    "Pc": 1,
+    "Pd": 2,
+    "Pe": 7,
+    "Pf": 3,
+    "Pi": 3,
+    "Po": 24,
+    "Ps": 7,
+    "Sc": 1,
+    "Sk": 2,
+    "Sm": 6,
+    "Zs": 1
+  },
+  "output": "E:\\SteamLibrary\\steamapps\\common\\Pathologic\\Pathologic2Zh_Localization\\data\\characters\\all_chars.txt",
+  "sha256": "f344955ffe51ba60809f9c35b2111f0f19102f6dab6865a4ad54505c6acc7d12"
+}

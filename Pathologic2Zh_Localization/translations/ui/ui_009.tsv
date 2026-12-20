@@ -1,0 +1,50 @@
+ui:Interact.SaveGame	保存游戏
+ui:Interact.LoadGame	读取游戏
+ui:Interact.AskForRepair	请求修理
+ui:Interact.Repair	修理
+ui:Interact.UpgradeInventory	升级物品栏
+ui:Interact.Broken	已损坏
+ui:Interact.Empty	空
+ui:Interact.AurochsBloodSource	取血
+ui:Interact.AurochsBloodSourceEmpty	干涸
+ui:Interact.EarthHealingExausted	已耗尽
+ui:Interact.EarthHealingNoBlood	需要血液
+ui:Interact.EarthHealing	倒入血液
+ui:Interact.FastTravel	乘船
+ui:Tooltip.Fight	按 <hotkey>Fire</hotkey> 攻击，按住 <hotkey>Block</hotkey> 格挡。
+ui:Tooltip.TheEndOfTheDay	这一天结束了。剧院里正在排练新的哑剧。
+ui:Tooltip.MorningOfANewDay	新一天的早晨到来了。
+ui:Tooltip.Save	游戏已保存 
+ui:Tooltip.HealthIsTooLow	生命值过低，无法保存游戏。
+ui:Tooltip.Unholster	<hotkey>Unholster</hotkey> 举拳。
+ui:Tooltip.LightAttack	按 <hotkey>Fire</hotkey> 攻击。
+ui:Tooltip.PowerAttack	按住 <hotkey>Fire</hotkey> 破开敌人的格挡。
+ui:Tooltip.KeepAttacking	继续攻击。
+ui:Tooltip.Tired	耐力不足时，攻击会变弱。
+ui:Tooltip.BlockHisAttacks	按住 <hotkey>Block</hotkey> 格挡敌人的攻击。
+ui:Tooltip.CantBlockThemAll	并非所有攻击都能格挡。
+ui:Tooltip.StaminaGrowsFasterInBlock	战斗中格挡时，耐力恢复得更快。
+ui:Tooltip.MakeHimBleed	让他流血。
+ui:Tooltip.EnemyCanSurrender	敌人身负重伤时会投降。
+ui:Tooltip.YouKilledSurrender	杀死已经投降的对手是卑劣的。
+ui:Tooltip.HeartTrade	现在，让他的心脏在你胸膛里跳动吧。
+ui:Tooltip.OpenInventory	按 <hotkey>Inventory</hotkey> 打开物品栏
+ui:Tooltip.Flashlight	按 <hotkey>Flashlight</hotkey> 点亮提灯
+ui:Tooltip.NoMatches	点亮提灯需要火柴
+ui:Tooltip.SprintTutorial	按 <hotkey>Run</hotkey> 奔跑。
+ui:Tooltip.FocusModeTutorial	按 <hotkey>Compass</hotkey> 集中精神，辨认方向。
+ui:Tooltip.IntroFocusModeTutorial	按 <hotkey>Compass</hotkey> 会高亮那些有话说的人物。
+ui:Tooltip.FocusDoubleDialog	有些人可以连续交谈几次。\n按 <hotkey>Compass</hotkey> 查看。
+ui:Tooltip.UnholsterLamp	<keyboard>按 <hotkey>Weapon4</hotkey> 取出提灯</keyboard><joystick=1>按住 <hotkey>Unholster</hotkey> 并选择提灯</joystick>
+ui:Tooltip.UnholsterWeapon	<keyboard>按 <hotkey>Weapon3</hotkey> 取出近战武器</keyboard><joystick=1>按住 <hotkey>Unholster</hotkey> 并选择近战武器</joystick>
+ui:Tooltip.KnockSuccess	住户们信任你……至少目前如此。
+ui:Tooltip.KnockFailure	住户们不够信任你，不会让你进去。
+ui:Tooltip.KnockQuest	光靠信任打不开这扇门。
+ui:Tooltip.WeaponBroken	武器已损坏。攻击无效。
+ui:Tooltip.MindMapTutorial	按 <hotkey>MindMap</hotkey> 打开心灵地图。
+ui:Tooltip.CityMapTutorial	按 <hotkey>Map</hotkey> 打开地图。
+ui:Tooltip.HospitalD4Task	今日任务：给所有活着的病人服用止痛药。
+ui:Tooltip.HospitalD5Task	今日任务：给三名病人使用正确的抗生素。
+ui:Tooltip.HospitalD6Task	今日任务：取出六个器官，放进舞台上的冰柜里。
+ui:Tooltip.HospitalD7Task	今日任务：在剧院内外、死者之中找到活人。
+ui:Tooltip.HospitalD8Task	今日任务：等一个小时，直到有人来换班。

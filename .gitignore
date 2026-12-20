@@ -1,0 +1,29 @@
+# Local game / Unity directory links used by the rebuild tools
+/Pathologic_Data/
+/Data/
+/TMPFont/
+
+# Extracted original game text and translation working batches
+/Pathologic2Zh_Localization/context/
+/Pathologic2Zh_Localization/work/
+/Pathologic2Zh_Localization/data/catalog_all.jsonl
+/Pathologic2Zh_Localization/data/catalog_effective.jsonl
+/Pathologic2Zh_Localization/data/ui_effective.tsv
+
+# Installer local state (backups contain original game files)
+/Pathologic2Zh_Install/backup/
+/Pathologic2Zh_Install/last_apply_report.json
+
+# Loader local state and intermediate build files
+/Pathologic2Zh_Loader/backups/
+/Pathologic2Zh_Loader/native/*.obj
+/Pathologic2Zh_Loader/native/*.exp
+/Pathologic2Zh_Loader/native/*.lib
+/Pathologic2Zh_Loader/managed/font/obj/
+/Pathologic2Zh_Loader/managed/font/bin/**/*.pdb
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

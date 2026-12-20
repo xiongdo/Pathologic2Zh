@@ -1,0 +1,50 @@
+ui:UI.Menu.Repairing.NoItem	没有可修理的东西
+ui:UI.Menu.Repairing.MaxDurability	不需要修理
+ui:UI.Menu.Trade.PlayerInventory	我的物品
+ui:UI.Menu.Trade.TraderInventory	商人的物品
+ui:UI.Menu.Trade.PlayerOffer	你的出价
+ui:UI.Menu.Trade.TraderOffer	商人的出价
+ui:UI.Menu.Split.Split	拆分堆叠
+ui:UI.Menu.Split.Select	选择你想拿取的数量：
+ui:UI.Sleep.Option1.Button	小憩
+ui:UI.Sleep.Option1.Tooltip	休息几小时
+ui:UI.Sleep.Option2.Button	睡觉
+ui:UI.Sleep.Option2.Tooltip	好好睡一觉
+ui:UI.Sleep.Option3.Button	熟睡
+ui:UI.Sleep.Option3.Tooltip	睡到完全恢复
+ui:UI.Sleep.Hurting	我的生命正在流逝，我可能会在睡梦中死去
+ui:UI.Sleep.Hours.1	1 小时
+ui:UI.Sleep.Hours.2	2 小时
+ui:UI.Sleep.Hours.3	3 小时
+ui:UI.Sleep.Hours.4	4 小时
+ui:UI.Sleep.Hours.5	5 小时
+ui:UI.Sleep.Hours.6	6 小时
+ui:Interact.Loot	搜刮
+ui:Interact.Autopsy	尸检
+ui:Interact.Surgery	手术
+ui:Interact.Healing	给药
+ui:Interact.Prophylaxis	预防
+ui:Interact.Collect	采集
+ui:Interact.Dialog	交谈
+ui:Interact.Sleep	睡觉
+ui:Interact.Trade	交换
+ui:Interact.Merchant	交易
+ui:Interact.TradeImpossible	信任不足，无法交换
+ui:Interact.MerchantImpossible	信任不足，无法交易
+ui:Interact.Enter	进入
+ui:Interact.Leave	离开
+ui:Interact.Knock	敲门
+ui:Interact.BreakPicklock	撬锁
+ui:Interact.BreakPicklockNoPick	你没有开锁器
+ui:Interact.KeyOpening	用钥匙打开
+ui:Interact.Unblock	破开
+ui:Interact.Mark	标记
+ui:Interact.Use	使用
+ui:Interact.Open	打开
+ui:Interact.Close	关闭
+ui:Interact.Brewery	熬制
+ui:Interact.Mixture	调配
+ui:Interact.Hydrant	取水
+ui:Interact.HydrantEmpty	没有空瓶
+ui:Interact.Drink	饮用
+ui:Interact.Crime	他们会知道

@@ -1,0 +1,61 @@
+{
+  "package": "Pathologic2Zh",
+  "version": "1.0",
+  "built_at": "2026-12-20T23:25:16",
+  "files": [
+    {
+      "path": "winhttp.dll",
+      "bytes": 162816,
+      "sha256": "ddde7443770c4f0488dafd4f2405b8e6cca02b6989783e426c561da74bc95610",
+      "source": "Pathologic2Zh_Loader/build/winhttp.dll"
+    },
+    {
+      "path": "Pathologic_Data/Managed/Pathologic2Zh.Plugin.dll",
+      "bytes": 9728,
+      "sha256": "3f42fdbc7a5543a615fa0260ed6ab6f4642dd0c3b4d92ea26c1f59d6389b7aa5",
+      "source": "Pathologic2Zh_Loader/managed/font/bin/Release/netstandard2.1/Pathologic2Zh.Plugin.dll"
+    },
+    {
+      "path": "Pathologic_Data/Pathologic2Zh/zh_font.bundle",
+      "bytes": 6697754,
+      "sha256": "ca69b2e8725b6d3012dbd64dfca36bb5b7e16d87bd6a065098eb1bec10c7ba4c",
+      "source": "TMPFont/AssetBundles/pathologic2_zh_font"
+    },
+    {
+      "path": "Pathologic_Data/StreamingAssets/Localizations/ChineseSimplified.txt",
+      "bytes": 42257,
+      "sha256": "5ebb3ab8c3ced6fee8ae88e3ee8aa98d393db4bcc9b5e64194f3f62e0bb658cf",
+      "source": "Pathologic2Zh_Localization/build/UI/ChineseSimplified.txt"
+    },
+    {
+      "path": "Pathologic_Data/StreamingAssets/Localizations/Subtitles_ChineseSimplified.txt",
+      "bytes": 389773,
+      "sha256": "f4e2603649911a1928b771d6ed83b30d3fa97d48326beecd9b6564cdd985c070",
+      "source": "Pathologic2Zh_Localization/build/Final/Subtitles/Subtitles_ChineseSimplified.txt"
+    },
+    {
+      "path": "Data/VirtualMachine/PathologicSandbox/Localizations/ChineseSimplified.txt",
+      "bytes": 1603756,
+      "sha256": "994355933e00e4b05fc5ab011a2a210443cff785fa63bdaa6a93d5ccfc88041f",
+      "source": "Pathologic2Zh_Localization/build/Final/VM/PathologicSandbox/ChineseSimplified.txt"
+    },
+    {
+      "path": "Data/VirtualMachine/MarbleNest/Localizations/ChineseSimplified.txt",
+      "bytes": 244446,
+      "sha256": "d864f3d86a606eb67302d444764d7a40e6c4d69a24fa6070c0737e85e7efa431",
+      "source": "Pathologic2Zh_Localization/build/Final/VM/MarbleNest/ChineseSimplified.txt"
+    },
+    {
+      "path": "Data/VirtualMachine/PathologicHaruspexIntro/Localizations/ChineseSimplified.txt",
+      "bytes": 24816,
+      "sha256": "d26fbca69d6120410497a0ca01e893dc97e8a45d92c26dff1f66737a8990c72c",
+      "source": "Pathologic2Zh_Localization/build/Final/VM/PathologicHaruspexIntro/ChineseSimplified.txt"
+    },
+    {
+      "path": "Data/VirtualMachine/PathologicPlagueIntro/Localizations/ChineseSimplified.txt",
+      "bytes": 24825,
+      "sha256": "546e3e3cbb96e9f7986e88c5a1a6b922b13b318ee9fbb523a4913fa2ece0be0d",
+      "source": "Pathologic2Zh_Localization/build/Final/VM/PathologicPlagueIntro/ChineseSimplified.txt"
+    }
+  ]
+}

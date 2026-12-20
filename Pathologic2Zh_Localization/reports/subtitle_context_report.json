@@ -1,0 +1,2050 @@
+{
+  "total": 3411,
+  "effective": 2480,
+  "voices": {
+    "English": 1638,
+    "Russian": 1773
+  },
+  "group_count": 479,
+  "speaker_count": 476,
+  "top_speakers": [
+    [
+      "Sticky",
+      86
+    ],
+    [
+      "Changeling",
+      80
+    ],
+    [
+      "Plague",
+      72
+    ],
+    [
+      "Aglaya",
+      69
+    ],
+    [
+      "Anna",
+      59
+    ],
+    [
+      "Laska",
+      57
+    ],
+    [
+      "Mark",
+      56
+    ],
+    [
+      "Eva Yan",
+      55
+    ],
+    [
+      "Haruspex",
+      54
+    ],
+    [
+      "Aspity",
+      52
+    ],
+    [
+      "Katerina Saburova",
+      52
+    ],
+    [
+      "Lara",
+      52
+    ],
+    [
+      "Taya",
+      52
+    ],
+    [
+      "Khan",
+      50
+    ],
+    [
+      "Mishka",
+      50
+    ],
+    [
+      "Oyun",
+      50
+    ],
+    [
+      "Alexander Blok Day 8-12",
+      49
+    ],
+    [
+      "Peter",
+      48
+    ],
+    [
+      "Rubin",
+      47
+    ],
+    [
+      "Andrey",
+      46
+    ],
+    [
+      "Capella",
+      46
+    ],
+    [
+      "Maria",
+      46
+    ],
+    [
+      "Olgimsky",
+      46
+    ],
+    [
+      "Yulia Luricheva",
+      44
+    ],
+    [
+      "Notkin",
+      42
+    ],
+    [
+      "Grif",
+      40
+    ],
+    [
+      "Saburov",
+      38
+    ],
+    [
+      "Victor",
+      38
+    ],
+    [
+      "Georgy",
+      36
+    ],
+    [
+      "MarbleNest",
+      36
+    ]
+  ],
+  "groups": [
+    {
+      "group": "Characters_Changeling_All",
+      "entries": 80
+    },
+    {
+      "group": "Characters_Plague_All",
+      "entries": 72
+    },
+    {
+      "group": "Characters_Aglaya_All",
+      "entries": 69
+    },
+    {
+      "group": "Characters_Anna_All",
+      "entries": 59
+    },
+    {
+      "group": "Characters_Laska_All",
+      "entries": 57
+    },
+    {
+      "group": "Characters_Mark_All",
+      "entries": 56
+    },
+    {
+      "group": "Characters_Eva_Yan_All",
+      "entries": 55
+    },
+    {
+      "group": "Characters_Haruspex_All",
+      "entries": 54
+    },
+    {
+      "group": "Characters_Katerina_Saburova_All",
+      "entries": 52
+    },
+    {
+      "group": "Characters_Lara_All",
+      "entries": 52
+    },
+    {
+      "group": "Characters_Taya_All",
+      "entries": 52
+    },
+    {
+      "group": "Characters_Khan_All",
+      "entries": 50
+    },
+    {
+      "group": "Characters_Mishka_All",
+      "entries": 50
+    },
+    {
+      "group": "Characters_Oyun_All",
+      "entries": 50
+    },
+    {
+      "group": "Characters_Alexander_Blok_Day_8-12",
+      "entries": 49
+    },
+    {
+      "group": "Characters_Aspity_All",
+      "entries": 48
+    },
+    {
+      "group": "Characters_Peter_All",
+      "entries": 48
+    },
+    {
+      "group": "Characters_Rubin_All",
+      "entries": 47
+    },
+    {
+      "group": "Characters_Andrey_All",
+      "entries": 46
+    },
+    {
+      "group": "Characters_Capella_All",
+      "entries": 46
+    },
+    {
+      "group": "Characters_Maria_All",
+      "entries": 46
+    },
+    {
+      "group": "Characters_Olgimsky_All",
+      "entries": 46
+    },
+    {
+      "group": "Characters_Sticky_All",
+      "entries": 44
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_All",
+      "entries": 44
+    },
+    {
+      "group": "Characters_Notkin_All",
+      "entries": 42
+    },
+    {
+      "group": "Characters_Sticky_MarbleNest",
+      "entries": 42
+    },
+    {
+      "group": "Characters_Grif_All",
+      "entries": 40
+    },
+    {
+      "group": "Characters_Saburov_All",
+      "entries": 38
+    },
+    {
+      "group": "Characters_Victor_All",
+      "entries": 38
+    },
+    {
+      "group": "MarbleNest",
+      "entries": 36
+    },
+    {
+      "group": "Npc_Street_Talks",
+      "entries": 36
+    },
+    {
+      "group": "Characters_Bachelor_All",
+      "entries": 34
+    },
+    {
+      "group": "Characters_Yong_Vlad_All",
+      "entries": 34
+    },
+    {
+      "group": "Characters_Plague_Monologue",
+      "entries": 32
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_StreetTalks",
+      "entries": 31
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_2_StreetTalks",
+      "entries": 31
+    },
+    {
+      "group": "Characters_Georgy_All",
+      "entries": 26
+    },
+    {
+      "group": "Npc_Street_Talks_Boy",
+      "entries": 22
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_See_Enemy",
+      "entries": 22
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SeeEnemy",
+      "entries": 21
+    },
+    {
+      "group": "Npc_Street_Talks_Girl",
+      "entries": 21
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Low_Reputation",
+      "entries": 21
+    },
+    {
+      "group": "Theater_3-4",
+      "entries": 16
+    },
+    {
+      "group": "Theater_4-5",
+      "entries": 16
+    },
+    {
+      "group": "Characters_Bachelor_Day_4-11",
+      "entries": 14
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_DiseasedFever",
+      "entries": 14
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_DiseasedSleep",
+      "entries": 14
+    },
+    {
+      "group": "Theater_Backup_11_Night",
+      "entries": 13
+    },
+    {
+      "group": "Npc_SortedLipsync_Girl_Girl1_Hurt",
+      "entries": 12
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Blocked",
+      "entries": 12
+    },
+    {
+      "group": "Theater_Backup_6_Night",
+      "entries": 12
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_SeeEnemy",
+      "entries": 11
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_SuperPunch",
+      "entries": 11
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_SeeCrime",
+      "entries": 11
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Reaction_Thievery",
+      "entries": 11
+    },
+    {
+      "group": "Theater_Backup_1_Night",
+      "entries": 11
+    },
+    {
+      "group": "Theater_Backup_9_Night",
+      "entries": 11
+    },
+    {
+      "group": "Characters_Aspity_To_Haruspex",
+      "entries": 10
+    },
+    {
+      "group": "Characters_Georgy_MarbleNest",
+      "entries": 10
+    },
+    {
+      "group": "Characters_Maria_Day_4-11",
+      "entries": 10
+    },
+    {
+      "group": "Characters_Yong_Vlad_Day_1-7",
+      "entries": 10
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_Day_4-11",
+      "entries": 10
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_Diseased_DiseasedCough",
+      "entries": 10
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Need_Help",
+      "entries": 10
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_Diseased_DiseasedFever",
+      "entries": 9
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_PunchBlocked",
+      "entries": 9
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_RobberyReaction",
+      "entries": 9
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Knockdown",
+      "entries": 9
+    },
+    {
+      "group": "Theater_Backup_7_Night",
+      "entries": 9
+    },
+    {
+      "group": "Characters_Aspity_Day_4-11",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Bachelor_Day_4-7",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Haruspex_To_Bachelor",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Katerina_Saburova_To_Changeling",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Lara_Day_4-11",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Narrator_DayIsOver",
+      "entries": 8
+    },
+    {
+      "group": "Characters_Rubin_Day_4-11",
+      "entries": 8
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Catch",
+      "entries": 8
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_StopPursuit",
+      "entries": 8
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_HurtDodge",
+      "entries": 8
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_PunchUnblocked",
+      "entries": 8
+    },
+    {
+      "group": "Theater_Backup_10_Night",
+      "entries": 8
+    },
+    {
+      "group": "Theater_Backup_3_Night",
+      "entries": 8
+    },
+    {
+      "group": "Theater_Backup_4_Night",
+      "entries": 8
+    },
+    {
+      "group": "Npc_SortedLipsync_Girl_Girl1_RobberyReaction-2",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Capitulation",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_See_Enemy",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_SeeEnemy",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Girl_Girl1_SeeCrime",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_FearEnemy",
+      "entries": 7
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_RobberyReaction",
+      "entries": 7
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Fear_Enemy",
+      "entries": 7
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Normal_Reputation",
+      "entries": 7
+    },
+    {
+      "group": "Theater_Backup_5_Night",
+      "entries": 7
+    },
+    {
+      "group": "Characters_Aspity_To_Changeling",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Capella_Day_2-7",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Capella_To_Haruspex",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Changeling_Changeling_Plague",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Eva_Yan_Day_4-11",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Eva_Yan_To_Bachelor_Day_4-11",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Georgy_Day_8-11",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Georgy_To_Bachelor",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Grif_Day_1-7",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Grif_To_Changeling",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Grif_To_Haruspex",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Olgimsky_Day_1-6",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Olgimsky_Day_4-11",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Oyun_To_Changeling",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Peter_Day_4-11",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Victor_To_Changeling",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_Day_5-11",
+      "entries": 6
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_DiseasedPainUp",
+      "entries": 6
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_SeeEnemy_Patrolman",
+      "entries": 6
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Blocked",
+      "entries": 6
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_PunchUnblocked",
+      "entries": 6
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SuperPunch",
+      "entries": 6
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Capitulation",
+      "entries": 6
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_PunchUnblocked",
+      "entries": 6
+    },
+    {
+      "group": "Characters_Aglaya_To_Changeling",
+      "entries": 5
+    },
+    {
+      "group": "Characters_Narrator",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Capitulation",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_NeedHelp",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SeeEnemy_Patrolman",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SeePlayerLowReputation",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Catch",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_See_Enemy_Patrolman",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_RobberyReaction-1",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_1_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_2_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_3_RobberyReaction-2",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_DialogNormalReputation",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Hurt",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_HurtDodge",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Hurt",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman1_SeeCrime",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_DialogLowReputation",
+      "entries": 5
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_DialogNormalReputation",
+      "entries": 5
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Cheer_Up",
+      "entries": 5
+    },
+    {
+      "group": "Theater_Backup_2_Night",
+      "entries": 5
+    },
+    {
+      "group": "Characters_Andrey_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Andrey_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Anna_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Anna_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Aspity_MarbleNest",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Aspity_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Capella_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Changeling_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Georgy_Day_9-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Grif_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Haruspex_To_Changeling_Day_7-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Khan_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Laska_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Laska_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Lisa_All",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Maria_Day_1-6",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Maria_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Maria_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Maria_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Mishka_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Mishka_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Mishka_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Notkin_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Notkin_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Notkin_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Oyun_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Saburov_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Saburov_To_Changeling",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Sticky_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Sticky_To_Haruspex",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Taya_Day_1-8",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Victor_Day_4-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Victor_Day_9-11",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_To_Bachelor",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Girl_Girl1_Death",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_DiseasedDeath",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Stop_Pursuit",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_NeedHelp",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_RobberyReaction-1",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_SeeWeapon",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_Catch",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_NeedHelp",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_Stop_Pursuit",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_Catch",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_NeedHelp",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_StopPursuit",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_SuperPunch",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_1_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_2_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_3_SeePlayerLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_Diseased_DiseasedPainUp",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_Diseased_DiseasedSleep",
+      "entries": 4
+    },
+    {
+      "group": "Theater_2-3",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_DialogLowReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_DialogNormalReputation",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_FightWin",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Loot",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_PunchedBlocked",
+      "entries": 4
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_RobberyReaction",
+      "entries": 4
+    },
+    {
+      "group": "Npc_Street_Talks_Man",
+      "entries": 4
+    },
+    {
+      "group": "Npc_Street_Talks_Woman",
+      "entries": 4
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Player_Defeat",
+      "entries": 4
+    },
+    {
+      "group": "Theater_Backup_8_Night",
+      "entries": 4
+    },
+    {
+      "group": "Characters_Katerina_Saburova_To_Bachelor",
+      "entries": 3
+    },
+    {
+      "group": "Characters_Katerina_Saburova_To_Haruspex",
+      "entries": 3
+    },
+    {
+      "group": "Characters_Khan_To_Changeling",
+      "entries": 3
+    },
+    {
+      "group": "Characters_Khan_To_Haruspex",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_RobberyReaction-1",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_ShowWeapon",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Super_Punch",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_Capitulation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_RobberyReaction-1",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_ShowWeapon",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_Super_Punch",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_Capitulation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_1_Capitulation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_2_Capitulation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman_3_Capitulation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_RobberyReaction",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_SeeEnemy",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_SeePlayerLowReputation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_FireDeath",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_Death",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SeeCrime",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Loot",
+      "entries": 3
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman1_DialogNormalReputation",
+      "entries": 3
+    },
+    {
+      "group": "Npc_Voice_Reactions_Man_Stop_Pursuit",
+      "entries": 3
+    },
+    {
+      "group": "Characters_Aglaya_Day_8",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Aglaya_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Alexander_Blok_Day_10",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Alexander_Blok_Day_11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Andrey_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Andrey_To_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Anna_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Anna_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Anna_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Aspity_Day_4-7",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Aspity_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Bachelor_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Bachelor_To_Haruspex_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Capella_Day_6-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Capella_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Capella_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Capella_To_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Changeling_Day_4-9",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Changeling_Day_6-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Changeling_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Eva_Yan_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Eva_Yan_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_Day_4-7",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_To_Bachelor_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_To_Bachelor_Day_6-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_To_Haruspex_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Georgy_To_Haruspex_Day_6-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Grif_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Grif_Day_8-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Grif_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Grif_To_Changeling_Day_1-3",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Grif_To_Haruspex_Day_1-3",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Haruspex_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Katerina_Saburova_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Katerina_Saburova_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Katerina_Saburova_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Khan_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Khan_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Khan_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Lara_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Lara_To_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Lara_To_Bachelor_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Lara_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Lara_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Laska_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Laska_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Laska_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Laska_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Maria_Day_6-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Maria_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_Day_8",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_Day_8-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mark_To_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mishka_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Mishka_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Narrator_FatherLetter_1",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Narrator_FatherLetter_2",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Notkin_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Notkin_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Notkin_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Notkin_To_Changeling_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Notkin_To_Haruspex_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Olgimsky_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Olgimsky_To_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Olgimsky_To_Bachelor_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Olgimsky_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Oyun_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Oyun_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Peter_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Peter_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_01",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_02",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_03",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_04",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_05",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_Butchery_06",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Plague_First",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Rubin_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Rubin_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Saburov_Day_1-9",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Saburov_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Saburov_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Sticky_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Sticky_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Sticky_To_Bachelor_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Sticky_To_Haruspex_Day_4-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Taya_Day_8-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Taya_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Taya_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Taya_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Victor_Day_4-7",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Victor_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Victor_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yong_Vlad_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yong_Vlad_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yong_Vlad_To_Changeling_Day_1-7",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yong_Vlad_To_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yong_Vlad_To_Haruspex_Day_1-7",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_Day_9-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_IsidoorHouse",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_Theater",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_To_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_To_Changeling_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Characters_Yulia_Luricheva_To_Haruspex_Day_7-11",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man_Diseased_DiseasedCough",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man3_TownHails",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_ShowWeapon",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_1_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_2_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_3_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_4_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_5_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_6_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_7_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_10-11_8_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_1_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_10_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_11_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_12_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_13_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_2_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_3_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_4_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_5_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_6_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_7_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_8_Khan",
+      "entries": 2
+    },
+    {
+      "group": "Theater_11-12_9_Kapella",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_1_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_10_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_11_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_2_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_3_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_4_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_5_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_6_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_7_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_8_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_1-2_9_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_2-3_1_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_2-3_2_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_2-3_3_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_2-3_4_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_2-3_5_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_1_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_2_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_3_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_4_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_5_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_6_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_7_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_3-4_8_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_1_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_2_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_3_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_4_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_5_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_6_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_7_Kogot",
+      "entries": 2
+    },
+    {
+      "group": "Theater_4-5_8_Kluv",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_1_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_2_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_3_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_4_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_5_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_6_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_5-6_Temp",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_1_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_10_Saburov",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_11_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_12_Gofman",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_2_Nerchik",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_3_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_4_Nerchik",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_5_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_6_Saburov",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_7_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_8_Saburov",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_9_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_6-7_Temp",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_1_Man1",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_2_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_3_Man2",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_4_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_5_Man3",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_6_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_7_Man4",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_8_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_7-8_9_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_8-9_1_Blok",
+      "entries": 2
+    },
+    {
+      "group": "Theater_8-9_2_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_8-9_3_Blok",
+      "entries": 2
+    },
+    {
+      "group": "Theater_8-9_4_Mark",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_1_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_2_Burakh",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_3_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_4_Burakh",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_5_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_6_Burakh",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_7_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_8_Burakh",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_9_Aglaya",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_1_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_10_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_11_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_12_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_13_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_14_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_15_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_16_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_2_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_3_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_4_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_5_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_6_Changeling",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_7_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_8_Bachelor",
+      "entries": 2
+    },
+    {
+      "group": "Theater_Intro_9_Haruspex",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_Capitulation",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_FightWin",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_SeeWomanEnemy",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_DialogLowReputation",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_StopPursuit",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_Death",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_DeathInFire",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_SeePlayerLowReputation",
+      "entries": 2
+    },
+    {
+      "group": "Theater_9-10_Temp",
+      "entries": 2
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man4_PunchUnblocked",
+      "entries": 1
+    },
+    {
+      "group": "Characters_Aglaya_To_Haruspex",
+      "entries": 1
+    },
+    {
+      "group": "Characters_Haruspex_Butchery_01",
+      "entries": 1
+    },
+    {
+      "group": "Characters_Haruspex_Butchery_02",
+      "entries": 1
+    },
+    {
+      "group": "Characters_Haruspex_Butchery_03",
+      "entries": 1
+    },
+    {
+      "group": "Characters_Haruspex_Butchery_04",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_NeedHelp",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Boy_Boy1_SeeCrime",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_DeathInFire",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man1_SeeWomanEnemy",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Man_Man2_DialogLowReputation",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman1_DeathInFire",
+      "entries": 1
+    },
+    {
+      "group": "Npc_SortedLipsync_Woman_Woman2_SeeWomanEnemy",
+      "entries": 1
+    }
+  ]
+}

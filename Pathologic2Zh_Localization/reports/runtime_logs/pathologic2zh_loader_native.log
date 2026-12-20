@@ -1,0 +1,12 @@
+[2026-12-20 02:20:35] winhttp proxy loaded
+[2026-12-20 02:20:35] GetProcAddress hooks installed: UnityPlayer=1, exe=1
+[2026-12-20 02:20:35] intercepted GetProcAddress(mono_jit_init_version), module=00007FF84F100000
+[2026-12-20 02:20:35] mono_jit_init_version returned domain=000001C998A32D20
+[2026-12-20 02:20:35] opening managed assembly: E:\SteamLibrary\steamapps\common\Pathologic\Pathologic_Data\Managed\Pathologic2Zh.Plugin.dll
+[2026-12-20 02:20:35] managed entry point completed
+[2026-12-20 11:07:04] winhttp proxy loaded
+[2026-12-20 11:07:04] GetProcAddress hooks installed: UnityPlayer=1, exe=1
+[2026-12-20 11:07:04] intercepted GetProcAddress(mono_jit_init_version), module=00007FF84D570000
+[2026-12-20 11:07:04] mono_jit_init_version returned domain=000002928D1C2D20
+[2026-12-20 11:07:04] opening managed assembly: E:\SteamLibrary\steamapps\common\Pathologic\Pathologic_Data\Managed\Pathologic2Zh.Plugin.dll
+[2026-12-20 11:07:04] managed entry point completed

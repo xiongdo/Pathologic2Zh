@@ -1,0 +1,50 @@
+ui:UI.Menu.Main.Settings.Graphics.TextureQuality.0	低（2 GB 显存）
+ui:UI.Menu.Main.Settings.Graphics.TextureQuality.1	中（3 GB 显存）
+ui:UI.Menu.Main.Settings.Graphics.TextureQuality.2	高（4 GB 显存）
+ui:UI.Menu.Main.Settings.Graphics.TextureQuality.3	极高
+ui:UI.Menu.Main.Settings.Graphics.VolumetricLighting	体积光
+ui:UI.Menu.Main.Settings.Graphics.VolumetricLighting.Off	关闭
+ui:UI.Menu.Main.Settings.Graphics.VolumetricLighting.Quarter	低
+ui:UI.Menu.Main.Settings.Graphics.VolumetricLighting.Half	中
+ui:UI.Menu.Main.Settings.Graphics.VolumetricLighting.Full	高
+ui:UI.Menu.Main.Settings.Graphics.VSync	垂直同步
+ui:UI.Menu.Main.Settings.Graphics.VSync.0	关闭
+ui:UI.Menu.Main.Settings.Graphics.VSync.1	开启
+ui:UI.Menu.Main.Settings.Graphics.VSync.2	1/2 刷新率
+ui:UI.Menu.Main.Settings.Graphics.VSync.3	1/3 刷新率
+ui:UI.Menu.Main.Settings.Graphics.VSync.4	1/4 刷新率
+ui:UI.Menu.Main.Settings.Keys.Backward	后退
+ui:UI.Menu.Main.Settings.Keys.Character	角色
+ui:UI.Menu.Main.Settings.Keys.Forward	前进
+ui:UI.Menu.Main.Settings.Keys.Interact	互动
+ui:UI.Menu.Main.Settings.Keys.Inventory	物品栏
+ui:UI.Menu.Main.Settings.Keys.Jump	跳跃
+ui:UI.Menu.Main.Settings.Keys.Left	向左
+ui:UI.Menu.Main.Settings.Keys.Map	城镇地图
+ui:UI.Menu.Main.Settings.Keys.Mindmap	思绪
+ui:UI.Menu.Main.Settings.Keys.Right	向右
+ui:UI.Menu.Main.Settings.Keys.Sprint	冲刺
+ui:UI.Menu.Main.Settings.Keys	按键绑定
+ui:UI.Menu.Main.Settings	设置
+ui:UI.Menu.Main.LoadGame	读取游戏
+ui:UI.Menu.Main.DeleteGame	删除游戏
+ui:UI.Menu.Main.ReleaseDate	2019年5月23日
+ui:UI.Menu.Main.Feedback	添加至愿望单
+ui:UI.Menu.Protagonist.Autopsy.Title	尸检
+ui:UI.Menu.Protagonist.Autopsy.NoInstrument	需要手术刀
+ui:UI.Menu.Protagonist.Autopsy.BrokenInstrument	手术刀已损坏
+ui:UI.Menu.Protagonist.Autopsy.OrganDamageChance	损伤器官的概率： 
+ui:UI.Menu.Protagonist.Autopsy.InstrumentDamage	手术刀损耗：
+ui:UI.Menu.Protagonist.Autopsy.LowDamage	低
+ui:UI.Menu.Protagonist.Autopsy.AverageDamage	中
+ui:UI.Menu.Protagonist.Autopsy.HighDamage	高
+ui:UI.Menu.Protagonist.Autopsy.LowChance	低
+ui:UI.Menu.Protagonist.Autopsy.AverageChance	中
+ui:UI.Menu.Protagonist.Autopsy.HighChance	高
+ui:UI.Menu.Protagonist.Autopsy.BloodButton	抽血
+ui:UI.Menu.Protagonist.Autopsy.NoBlood	无血可抽
+ui:UI.Menu.Protagonist.Autopsy.NoBottle	需要空瓶
+ui:UI.Menu.Protagonist.Autopsy.OrganDamaged	器官受损
+ui:UI.Menu.Protagonist.BoundHealthState.Normal.Male	健康
+ui:UI.Menu.Protagonist.BoundHealthState.Normal.Female	健康
+ui:UI.Menu.Protagonist.BoundHealthState.Danger.Male	处于危险

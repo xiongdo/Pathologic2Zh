@@ -1,0 +1,30 @@
+{
+  "vm": {
+    "PathologicSandbox": {
+      "lines": 21017,
+      "translated": 18964,
+      "sha256": "994355933e00e4b05fc5ab011a2a210443cff785fa63bdaa6a93d5ccfc88041f"
+    },
+    "MarbleNest": {
+      "lines": 4217,
+      "translated": 2445,
+      "sha256": "d864f3d86a606eb67302d444764d7a40e6c4d69a24fa6070c0737e85e7efa431"
+    },
+    "PathologicHaruspexIntro": {
+      "lines": 535,
+      "translated": 280,
+      "sha256": "d26fbca69d6120410497a0ca01e893dc97e8a45d92c26dff1f66737a8990c72c"
+    },
+    "PathologicPlagueIntro": {
+      "lines": 541,
+      "translated": 251,
+      "sha256": "546e3e3cbb96e9f7986e88c5a1a6b922b13b318ee9fbb523a4913fa2ece0be0d"
+    }
+  },
+  "subtitles": {
+    "lines": 3411,
+    "translated": 2480,
+    "sha256": "f4e2603649911a1928b771d6ed83b30d3fa97d48326beecd9b6564cdd985c070"
+  },
+  "errors": []
+}

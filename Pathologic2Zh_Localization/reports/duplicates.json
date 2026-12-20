@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+    "key": "StorableTooltip.Excellent",
+    "first_line": 44,
+    "first_value": "Отличное",
+    "duplicate_line": 56,
+    "duplicate_value": "УБРАТЬ ЭТОТ СТЕЙТ"
+  },
+  {
+    "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+    "key": "StorableTooltip.Good",
+    "first_line": 46,
+    "first_value": "Хорошее",
+    "duplicate_line": 57,
+    "duplicate_value": "В отличном состоянии"
+  },
+  {
+    "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+    "key": "StorableTooltip.Average",
+    "first_line": 40,
+    "first_value": "Среднее",
+    "duplicate_line": 58,
+    "duplicate_value": "На ладан дышит"
+  },
+  {
+    "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+    "key": "StorableTooltip.Bad",
+    "first_line": 41,
+    "first_value": "Плохое",
+    "duplicate_line": 59,
+    "duplicate_value": "ЗАМЕНИТЬ СТЕЙТ НА ДВА (см. редмайн)"
+  },
+  {
+    "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+    "key": "GameActionType.Weapon3",
+    "first_line": 613,
+    "first_value": "Холодное оружие",
+    "duplicate_line": 614,
+    "duplicate_value": "Фонарь"
+  }
+]

@@ -1,0 +1,50 @@
+ui:GameActionType.Weapon3	近战武器
+ui:GameActionType.Weapon4	提灯
+ui:GameActionType.Compass	罗盘
+ui:UI.Menu.Main.Settings.Difficulty	难度
+ui:UI.Menu.Main.Settings.Difficulty.OriginalExperience	预设难度
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.OriginalExperience	《瘟疫2》讲述的是一场灾难。游戏难度是我们讲述这个故事的手段之一。关闭预设难度后，你可以调整游戏平衡。不过，我们不建议在第一次游玩时这样做。《瘟疫2》的设计初衷就是让人几乎难以承受。
+ui:UI.Menu.Main.Settings.Difficulty.Confirmation	确定要放弃预设难度吗？\n严酷的试炼是《瘟疫2》的一部分。
+ui:UI.Menu.Main.Settings.Difficulty.Preset	难度等级
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Default	成虫
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Easy1	茧
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Easy2	幼虫
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Custom	自定义
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Preset	<b>成虫</b>\n预设难度。有机会完全按照原定设想经历这场试炼。\n\n<b>茧</b>\n高难度，接近预设水平。如果你常常只差一点就失败，这可能是个好选择。\n\n<b>幼虫</b>\n中等难度。试炼被削弱，但依然存在：这不是“故事模式”。如果你想让游戏更简单，请手动调整下方的滑块。
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Easy2.Description	中等难度。\n试炼被削弱，但依然存在：这不是“故事模式”。
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Easy1.Description	高难度。\n接近预设水平。适合不怕艰难、但需要一点小小照顾的人。
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Default.Description	预设难度。\n你会经常苦苦挣扎，也很可能会死去。而这会让你对《瘟疫2》的世界产生新的理解。
+ui:UI.Menu.Main.Settings.Difficulty.Preset.Description	之后你可以随时在游戏设置中更改。
+ui:UI.Menu.Main.Settings.Difficulty.Group.Player_Stats	玩家参数
+ui:UI.Menu.Main.Settings.Difficulty.Group.Items_Stats	物品参数
+ui:UI.Menu.Main.Settings.Difficulty.Group.Damage_Stats	伤害参数
+ui:UI.Menu.Main.Settings.Difficulty.Item.Hunger_Speed	饥饿增长速度
+ui:UI.Menu.Main.Settings.Difficulty.Item.Hunger_Damage	饥饿伤害
+ui:UI.Menu.Main.Settings.Difficulty.Item.Fatigue_Speed	疲劳增长速度
+ui:UI.Menu.Main.Settings.Difficulty.Item.Fatigue_Damage	疲劳伤害
+ui:UI.Menu.Main.Settings.Difficulty.Item.Immunity_Speed	免疫力恢复
+ui:UI.Menu.Main.Settings.Difficulty.Item.Thirst_Speed	口渴增长速度
+ui:UI.Menu.Main.Settings.Difficulty.Item.Stamina_Drain	奔跑时耐力消耗
+ui:UI.Menu.Main.Settings.Difficulty.Item.Infection_Speed	感染增长
+ui:UI.Menu.Main.Settings.Difficulty.Item.Food_Value	食物价值
+ui:UI.Menu.Main.Settings.Difficulty.Item.Clothes_Durability	衣物磨损
+ui:UI.Menu.Main.Settings.Difficulty.Item.Player_Weapon_Attack	造成伤害
+ui:UI.Menu.Main.Settings.Difficulty.Item.Player_Weapon_Durability	武器磨损
+ui:UI.Menu.Main.Settings.Difficulty.Item.Medicine_Value	治疗物品效果
+ui:UI.Menu.Main.Settings.Difficulty.Item.Plague_Attack	感染几率
+ui:UI.Menu.Main.Settings.Difficulty.Item.NPC_Attack	承受伤害
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Hunger_Speed	<b>对玩法的影响：高。</b> \n身体的呼唤会让人分心。它迫使你在自己的生命与拯救他人之间做出选择。\n如果这项参数过低，就会削弱游戏的主要冲突之一。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Hunger_Damage	<b>对玩法的影响：中。</b> \n饥饿角色失去生命的速度。\n如果你想调整游玩过程中的饥饿机制，我们建议先改动这项参数，再去调整饥饿增长速度。\n如果把它降到 70% 以下，饥饿角色在睡眠中恢复生命的速度就会快于失去生命的速度。这可以让人摆脱“饥饿死亡循环”。不过，我们不建议用这样的参数玩完整款游戏：最好只在困难时临时启用。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Fatigue_Speed	<b>对玩法的影响：高。</b> \n它决定了这场演出的节奏。它带来必要的幕间休息，并提供关键的剧情洞见。\n梦境位于《瘟疫2》的核心。除非绝对必要，我们不建议调整这项参数。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Fatigue_Damage	<b>对玩法的影响：中。</b> \n疲惫角色失去生命的速度。\n如果你常常还没走到床边就因疲劳而死，或者需要额外的动力来更好地安排一天，可以调整这项参数。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Immunity_Speed	<b>对玩法的影响：中。</b> \n只要不在对抗沙疫，免疫力就会逐渐恢复。\n提高这项参数，你在感染区中生存会更容易，也就能更放心地深入其中。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Thirst_Speed	<b>对玩法的影响：中。</b> \n口渴提醒我们，匆忙是有代价的，而且代价与日俱增。\n降低这项参数，你可以更放心地奔跑和战斗，也能少花些时间找水。这会影响到演出的节奏。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Stamina_Drain	<b>对玩法的影响：高。</b> \n你可以跑得更久，不必中途喘息。这或许很舒服。\n但请记住，这并不是预设的节奏。如果这项参数改得太多，就有可能跑在剧本前面，从舞台上摔下去。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Infection_Speed	<b>对玩法的影响：高。</b> \n当一个人被感染后，疾病会在其体内蔓延，逐渐取代所有其他念头与目标。\n调整这项参数，你可以决定与这场演出中的一位主角正面交锋时，会感受到多大的冲击。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Food_Value	<b>对玩法的影响：高。</b> \n它会影响你看到一块面包时的心情。\n如果你总是被饥饿折磨，也许可以稍微调高。但请记住，这会削弱游戏的主要冲突之一。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Clothes_Durability	<b>对玩法的影响：中。</b> \n这项参数越低，你的衣物就越耐穿。\n衣物能让人更放心地穿过感染区，或参与打斗。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Player_Weapon_Attack	<b>对玩法的影响：高。</b> \n这项参数越高，击败敌人就越容易。\n让战斗变得毫无难度，会削弱游戏的另一项核心冲突。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Player_Weapon_Durability	<b>对玩法的影响：中。</b> \n这项参数越低，你的武器就越耐用。\n在《瘟疫2》里，武器很稀缺。手术刀或左轮手枪需要像朋友一样悉心保养。调整这项参数也许能让保养容易一些。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Medicine_Value	<b>对玩法的影响：高。</b> \n这项参数越高，绷带恢复的生命就越多，酊剂恢复的免疫力也越多。它不影响治疗他人，也不影响抗生素的效果。\n调整这项参数可以让自己的生存更容易，从而有更多时间和资源去帮助别人。
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.Plague_Attack	<b>对玩法的影响：高。</b> \n它决定了你每次接触瘟疫时，会承受多少感染（和/或免疫力损伤）。\n被感染并不好受，但我们不建议完全避免它。如果你从未亲身体验过瘟疫，又怎么能与之抗争？
+ui:UI.Menu.Main.Settings.Difficulty.Tooltip.NPC_Attack	<b>对玩法的影响：高。</b> \n这项参数越高，战斗就越危险。\n死亡可能猝不及防。如果你觉得战斗吃力，我们建议在调整这项参数前，先提高“造成伤害”。

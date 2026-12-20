@@ -1,0 +1,207 @@
+Process is running in low integrity mode...
+Mono path[0] = 'E:/SteamLibrary/steamapps/common/Pathologic/Pathologic_Data/Managed'
+Mono config path = 'E:/SteamLibrary/steamapps/common/Pathologic/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Initialize engine version: 2022.3.62f3 (96770f904ca7)
+[Subsystems] Discovering subsystems at path E:/SteamLibrary/steamapps/common/Pathologic/Pathologic_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4090 (ID=0x2684)
+    Vendor:   NVIDIA
+    VRAM:     24138 MB
+    Driver:   32.0.16.2101
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.047 seconds
+- Finished resetting the current domain, in  0.001 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+UnloadTime: 0.643600 ms
+IAssetDatabase : AssetDatabaseBuild
+Curl error 23: Failure writing output to destination, passed 293 returned 0
+INFO | 02:20:44 | 0 | Date : 20:12:2026
+INFO | 02:20:44 | 0 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 0 | [Engine] Compute assembly : Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+INFO | 02:20:44 | 0 | [Engine] Compute assembly : Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null , type count : 7773
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialize , declaring type : Cofe.Serializations.Converters.BindDefaultConverter , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialize , declaring type : Cofe.Serializations.Data.Mapping.DefaultMapping , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.CommonGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.ConsoleGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.GroupDebugService , target : null
+INFO | 02:20:44 | 0 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.HerbRootsGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.InputGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.InteractableGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.MapGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.NavigationGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.ParametersGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.RegionGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.ScenesGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.SelectionGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.TextureStreamingGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.TimeGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Debugs.WeatherGroupDebug , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindBlueprintConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindImmortalConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindSettingsConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindSoundConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindStorableConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindTimeConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Engine.Source.Services.Consoles.Binds.BindWeatherConsoleCommands , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : RegisterTargets , declaring type : Engine.Source.Services.Consoles.Binds.CommonTargets , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Inspectors.CommonInspectedDrawers , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Inspectors.EngineInspectedDrawers , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Inspectors.MethodInspectedDrawers , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialise , declaring type : Inspectors.UnityInspectedDrawers , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialize , declaring type : Scripts.Tools.Serializations.Converters.BindUnityConverter , target : null
+INFO | 02:20:44 | 0 | Invoke initialiser, name : Initialize , declaring type : Serializations.CustomTypeResolve , target : null
+INFO | 02:20:44 | 0 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 0 | ComputeAffinity , try compute
+INFO | 02:20:44 | 0 | ComputeAffinity , try disable ht
+INFO | 02:20:44 | 0 | Loaded system info , cores : 32 , logics : 32
+INFO | 02:20:44 | 0 | ComputeAffinity , NumberOfCores : 32
+INFO | 02:20:44 | 0 | ComputeAffinity , NumberOfLogicalProcessors : 32
+INFO | 02:20:44 | 0 | ComputeAffinity , current value : 0b11111111111111111111111111111111
+INFO | 02:20:44 | 0 | ComputeAffinity , no ht detected
+INFO | 02:20:44 | 0 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 0 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 0 | Load main scene, elapsed : 00:00:00.6395068
+ERROR | 02:20:44 | 24 | GRDKUtility.Initialize: Failed
+INFO | 02:20:44 | 24 | Current memory strategy : NoGCMemoryStrategy
+INFO | 02:20:44 | 24 | Build Version : 2.1.31648-rel-st
+INFO | 02:20:44 | 24 | Build Time : 11/11/2026 16:07:45
+INFO | 02:20:44 | 24 | Build Label : Patch 31648 -st
+INFO | 02:20:44 | 24 | Unity Version : 2022.3.62f3
+INFO | 02:20:44 | 24 | [Engine] EngineApplication : MoveNext , scene : Assets/Game/Data/Scenes/Main.unity
+INFO | 02:20:44 | 24 | [Engine] EngineApplication : MoveNext , current folder : 'E:\SteamLibrary\steamapps\common\Pathologic
+INFO | 02:20:44 | 24 | [Engine] AchievementService
+INFO | 02:20:44 | 24 | [Engine] AssetLoader
+INFO | 02:20:44 | 24 | [Engine] AudioMixerValueService
+INFO | 02:20:44 | 24 | [Engine] BackerUnlocksService
+INFO | 02:20:44 | 24 | [Engine] CameraService
+INFO | 02:20:44 | 24 | [Engine] CombatService
+INFO | 02:20:44 | 24 | [Engine] ConsoleService
+INFO | 02:20:44 | 24 | [Engine] EffectsService
+INFO | 02:20:44 | 24 | [Engine] EnvironmentService
+INFO | 02:20:44 | 24 | [Engine] Factory
+INFO | 02:20:44 | 24 | [Engine] FlockService
+INFO | 02:20:44 | 24 | [Engine] FogController
+INFO | 02:20:44 | 24 | [Engine] GameActionService
+INFO | 02:20:44 | 24 | [Engine] GameLauncher
+INFO | 02:20:44 | 24 | [Engine] GizmoService
+INFO | 02:20:44 | 24 | [Engine] HierarchyService
+INFO | 02:20:44 | 24 | [Engine] InitialiseEngineProgressService
+INFO | 02:20:44 | 24 | [Engine] InsideIndoorListener
+INFO | 02:20:44 | 24 | [Engine] LoadGameProgressService
+INFO | 02:20:44 | 24 | [Engine] LocalizationService
+INFO | 02:20:44 | 24 | [Engine] LodService
+INFO | 02:20:44 | 24 | [Engine] OptimizationService
+INFO | 02:20:44 | 24 | [Engine] POIService
+INFO | 02:20:44 | 24 | [Engine] ProfilesService
+INFO | 02:20:44 | 24 | [Engine] RuntimeTemplateService
+INFO | 02:20:44 | 24 | [Engine] SavesService
+INFO | 02:20:44 | 24 | [Engine] SettingsViewService
+INFO | 02:20:44 | 24 | [Engine] Simulation
+INFO | 02:20:44 | 24 | [Engine] SubtitlesService
+INFO | 02:20:44 | 24 | [Engine] SuokCircleService
+INFO | 02:20:44 | 24 | [Engine] TimeService
+INFO | 02:20:44 | 24 | [Engine] UIService
+INFO | 02:20:44 | 24 | [Engine] VirtualMachineController
+INFO | 02:20:44 | 24 | [Engine] WeatherController
+INFO | 02:20:44 | 24 | ServiceLocatorUtility , attribute : DependAttribute
+   --- service : AchievementService
+   --- service : AssetLoader
+   --- service : AudioMixerValueService
+   --- service : CameraService
+   --- service : CombatService
+   --- service : TimeService_Generated
+   --- service : EnvironmentService
+   --- service : FlockService
+   --- service : FogController
+   --- service : GameActionService
+   --- service : GizmoService
+   --- service : RuntimeTemplateService
+   --- service : HierarchyService
+   --- service : Simulation
+   --- service : InsideIndoorListener
+   --- service : ProfilesService
+   --- service : LocalizationService
+   --- service : LodService
+   --- service : POIService
+   --- service : SuokCircleService
+   --- service : UIService
+   --- service : WeatherController_Generated
+   --- service : VirtualMachineController
+INFO | 02:20:44 | 24 | [Engine] Prepare initialise, count : 23 , elapsed : 00:00:00.0055401
+INFO | 02:20:44 | 24 | [Engine] Initialise service : AchievementService
+INFO | 02:20:44 | 24 | Steam AppId: 505230
+Facepunch.Steamworks Unity: WindowsPlayer
+Facepunch.Steamworks Os: Windows
+Facepunch.Steamworks Arch: x64
+InitClient: SteamAPI_Init returned false
+WARNING | 02:20:44 | 24 | Error starting Steam!
+INFO | 02:20:44 | 24 | [Engine] Initialise service complete : AchievementService , elapsed : 00:00:00.0098503
+INFO | 02:20:44 | 25 | [Engine] Initialise service : AssetLoader
+INFO | 02:20:44 | 25 | [Engine] Initialise service complete : AssetLoader , elapsed : 00:00:00.0000528
+INFO | 02:20:44 | 26 | [Engine] Initialise service : AudioMixerValueService
+INFO | 02:20:44 | 26 | [Engine] Initialise service complete : AudioMixerValueService , elapsed : 00:00:00.0000845
+INFO | 02:20:44 | 27 | [Engine] Initialise service : CameraService
+INFO | 02:20:44 | 27 | [Engine] Initialise service complete : CameraService , elapsed : 00:00:00.0000562
+INFO | 02:20:44 | 28 | [Engine] Initialise service : CombatService
+INFO | 02:20:44 | 28 | [Engine] Initialise service complete : CombatService , elapsed : 00:00:00.0000970
+INFO | 02:20:44 | 29 | [Engine] Initialise service : TimeService
+INFO | 02:20:44 | 29 | [Engine] Initialise service complete : TimeService , elapsed : 00:00:00.0000663
+INFO | 02:20:44 | 30 | [Engine] Initialise service : EnvironmentService
+INFO | 02:20:44 | 30 | [Engine] Initialise service complete : EnvironmentService , elapsed : 00:00:00.0000287
+INFO | 02:20:44 | 31 | [Engine] Initialise service : FlockService
+INFO | 02:20:44 | 31 | [Engine] Initialise service complete : FlockService , elapsed : 00:00:00.0000514
+INFO | 02:20:44 | 32 | [Engine] Initialise service : FogController
+INFO | 02:20:44 | 32 | [Engine] Initialise service complete : FogController , elapsed : 00:00:00.0005333
+INFO | 02:20:44 | 33 | [Engine] Initialise service : GameActionService
+INFO | 02:20:44 | 33 | [Engine] Initialise service complete : GameActionService , elapsed : 00:00:00.0018290
+INFO | 02:20:44 | 34 | [Engine] Initialise service : GizmoService
+INFO | 02:20:44 | 34 | [Engine] Initialise service complete : GizmoService , elapsed : 00:00:00.0000299
+INFO | 02:20:44 | 35 | [Engine] Initialise service : RuntimeTemplateService
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/3.xml.gz , elapsed : 00:00:00.0811166 , thread : 10
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/4.xml.gz , elapsed : 00:00:00.0624572 , thread : 10
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/1.xml.gz , elapsed : 00:00:00.1928170 , thread : 9
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/2.xml.gz , elapsed : 00:00:00.2126220 , thread : 7
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/6.xml.gz , elapsed : 00:00:00.0199709 , thread : 9
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/0.xml.gz , elapsed : 00:00:00.2260482 , thread : 8
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : LoadTemplateFile , file name : E:\SteamLibrary\steamapps\common\Pathologic/Data/Templates/5.xml.gz , elapsed : 00:00:00.1404556 , thread : 10
+INFO | 02:20:44 | 35 | RuntimeCompressedTemplateLoader : Load , elapsed : 00:00:00.2918049 , created : 325
+INFO | 02:20:44 | 36 | [Engine] Initialise service complete : RuntimeTemplateService , elapsed : 00:00:00.3632108
+INFO | 02:20:44 | 37 | [Engine] Initialise service : HierarchyService
+INFO | 02:20:44 | 37 | [Engine] Initialise service complete : HierarchyService , elapsed : 00:00:00.0001528
+INFO | 02:20:44 | 38 | [Engine] Initialise service : Simulation
+INFO | 02:20:44 | 38 | [Engine] Initialise service complete : Simulation , elapsed : 00:00:00.0024418
+INFO | 02:20:44 | 39 | [Engine] Initialise service : InsideIndoorListener
+INFO | 02:20:44 | 39 | [Engine] Initialise service complete : InsideIndoorListener , elapsed : 00:00:00.0003471
+INFO | 02:20:44 | 40 | [Engine] Initialise service : ProfilesService
+INFO | 02:20:44 | 40 | [Engine] Initialise service complete : ProfilesService , elapsed : 00:00:00.0007723
+INFO | 02:20:44 | 41 | [Engine] Initialise service : LocalizationService
+INFO | 02:20:44 | 41 | [Engine] Initialise service complete : LocalizationService , elapsed : 00:00:00.0313608
+INFO | 02:20:44 | 42 | [Engine] Initialise service : LodService
+INFO | 02:20:44 | 42 | [Engine] Initialise service complete : LodService , elapsed : 00:00:00.0000749
+INFO | 02:20:44 | 43 | [Engine] Initialise service : POIService
+INFO | 02:20:44 | 43 | [Engine] Initialise service complete : POIService , elapsed : 00:00:00.0000320
+INFO | 02:20:44 | 44 | [Engine] Initialise service : SuokCircleService
+INFO | 02:20:44 | 44 | [Engine] Initialise service complete : SuokCircleService , elapsed : 00:00:00.0000436
+INFO | 02:20:44 | 45 | [Engine] Initialise service : UIService
+INFO | 02:20:44 | 45 | [Engine] Initialise service complete : UIService , elapsed : 00:00:00.0194368
+INFO | 02:20:44 | 46 | [Engine] Initialise service : WeatherController
+INFO | 02:20:44 | 46 | [Engine] Initialise service complete : WeatherController , elapsed : 00:00:00.0021530
+INFO | 02:20:44 | 47 | [Engine] Initialise service : VirtualMachineController
+INFO | 02:20:44 | 48 | [Engine] Initialise MetaService
+INFO | 02:20:44 | 48 | [Engine] Initialise service complete : VirtualMachineController , elapsed : 00:00:00.0177374
+INFO | 02:20:44 | 49 | [Engine]  InitialiseServices , elapsed : 00:00:00.5566270
+INFO | 02:20:44 | 49 | GameLauncher:StartGame
+INFO | 02:20:44 | 51 | Try push window : IStartWindow , info : UIService:Push
+INFO | 02:20:44 | 51 | Enabled : True , info : StartWindow:set_IsEnabled
+INFO | 02:20:44 | 51 | StartWindow:OnEnable
+INFO | 02:20:44 | 51 | End translate window , info : UIService:MoveNext
+WARNING | 02:20:44 | 52 | Bride_With_Bull_Skull_Menu(Clone) doesn't contain NavMeshAgent unity component.
+INFO | 02:20:46 | 158 | [Sounds] Play sound, name : 8_THEODOR_BASTARD_Shaman_from_the_DownTown , context : (blueprint) MenuMusic

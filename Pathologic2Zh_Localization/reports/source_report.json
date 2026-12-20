@@ -1,0 +1,313 @@
+{
+  "generated_at": "2026-12-20T02:35:40",
+  "source_root": "E:\\SteamLibrary\\steamapps\\common\\Pathologic",
+  "source_policy": {
+    "ui": "English primary, Russian fallback",
+    "vm": "Russian primary, English fallback",
+    "subtitles": "Russian primary, English fallback"
+  },
+  "empty_value_rules": {
+    "empty": "value is empty after stripping whitespace",
+    "empty_marker": "subtitle value is exactly <empty>",
+    "placeholder": "value is exactly НУЖЕН ТЕКСТ (or TODO/TBD/FIXME/PLACEHOLDER)",
+    "dev_note": "recognized Russian developer note",
+    "editor_note": "bracketed English note containing 'your choice'"
+  },
+  "summary": {
+    "unique_keys": 30418,
+    "effective": 25114,
+    "source_lang": {
+      "en": 928,
+      "ru": 24186
+    },
+    "by_set": {
+      "ui": {
+        "unique_keys": 697,
+        "effective": 694
+      },
+      "vm": {
+        "unique_keys": 26310,
+        "effective": 21940
+      },
+      "subtitles": {
+        "unique_keys": 3411,
+        "effective": 2480
+      }
+    }
+  },
+  "groups": {
+    "ui": {
+      "unique_keys": 697,
+      "effective": 694,
+      "translatable": 694,
+      "source_lang": {
+        "en": 690,
+        "ru": 4
+      },
+      "en_usable": 690,
+      "ru_usable": 692,
+      "flags": {
+        "duplicate_key_ru": 5,
+        "en_cyrillic": 2,
+        "en_dev_note": 5,
+        "en_missing_key": 2,
+        "has_brace_placeholder": 4,
+        "has_newline_escape": 26,
+        "has_tags": 41,
+        "ru_dev_note": 3,
+        "ru_missing_key": 2,
+        "tag_mismatch": 3,
+        "untranslatable": 3
+      },
+      "en_file_lines": 709,
+      "ru_file_lines": 711,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 5,
+      "en_comments": 4,
+      "ru_comments": 4,
+      "en_blanks": 10,
+      "ru_blanks": 7
+    },
+    "vm:PathologicSandbox": {
+      "unique_keys": 21017,
+      "effective": 18964,
+      "translatable": 18964,
+      "source_lang": {
+        "ru": 18733,
+        "en": 231
+      },
+      "en_usable": 18559,
+      "ru_usable": 18733,
+      "flags": {
+        "en_cyrillic": 17,
+        "en_empty_value": 2458,
+        "has_brace_placeholder": 1,
+        "has_newline_escape": 1564,
+        "has_tags": 33,
+        "ru_empty_value": 2284,
+        "tag_mismatch": 531,
+        "untranslatable": 2053
+      },
+      "en_file_lines": 21018,
+      "ru_file_lines": 21018,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 0,
+      "en_comments": 0,
+      "ru_comments": 0,
+      "en_blanks": 1,
+      "ru_blanks": 1
+    },
+    "vm:MarbleNest": {
+      "unique_keys": 4217,
+      "effective": 2445,
+      "translatable": 2445,
+      "source_lang": {
+        "ru": 2445
+      },
+      "en_usable": 2445,
+      "ru_usable": 2445,
+      "flags": {
+        "en_cyrillic": 12,
+        "en_editor_note": 1,
+        "en_empty_value": 1760,
+        "en_placeholder": 11,
+        "has_newline_escape": 193,
+        "has_tags": 2,
+        "ru_editor_note": 1,
+        "ru_empty_value": 1760,
+        "ru_placeholder": 11,
+        "tag_mismatch": 13,
+        "untranslatable": 1772
+      },
+      "en_file_lines": 4218,
+      "ru_file_lines": 4218,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 0,
+      "en_comments": 0,
+      "ru_comments": 0,
+      "en_blanks": 1,
+      "ru_blanks": 1
+    },
+    "vm:PathologicHaruspexIntro": {
+      "unique_keys": 535,
+      "effective": 280,
+      "translatable": 280,
+      "source_lang": {
+        "ru": 280
+      },
+      "en_usable": 280,
+      "ru_usable": 280,
+      "flags": {
+        "en_empty_value": 255,
+        "has_newline_escape": 10,
+        "ru_empty_value": 255,
+        "tag_mismatch": 2,
+        "untranslatable": 255
+      },
+      "en_file_lines": 536,
+      "ru_file_lines": 536,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 0,
+      "en_comments": 0,
+      "ru_comments": 0,
+      "en_blanks": 1,
+      "ru_blanks": 1
+    },
+    "vm:PathologicPlagueIntro": {
+      "unique_keys": 541,
+      "effective": 251,
+      "translatable": 251,
+      "source_lang": {
+        "ru": 251
+      },
+      "en_usable": 245,
+      "ru_usable": 251,
+      "flags": {
+        "en_empty_value": 296,
+        "has_newline_escape": 16,
+        "ru_empty_value": 290,
+        "tag_mismatch": 1,
+        "untranslatable": 290
+      },
+      "en_file_lines": 542,
+      "ru_file_lines": 542,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 0,
+      "en_comments": 0,
+      "ru_comments": 0,
+      "en_blanks": 1,
+      "ru_blanks": 1
+    },
+    "subtitles": {
+      "unique_keys": 3411,
+      "effective": 2480,
+      "translatable": 2480,
+      "source_lang": {
+        "ru": 2473,
+        "en": 7
+      },
+      "en_usable": 2477,
+      "ru_usable": 2473,
+      "flags": {
+        "en_empty_marker": 934,
+        "has_tags": 380,
+        "ru_empty_marker": 938,
+        "tag_mismatch": 125,
+        "untranslatable": 931
+      },
+      "en_file_lines": 3412,
+      "ru_file_lines": 3412,
+      "en_invalid_lines": 0,
+      "ru_invalid_lines": 0,
+      "en_duplicate_occurrences": 0,
+      "ru_duplicate_occurrences": 0,
+      "en_comments": 0,
+      "ru_comments": 0,
+      "en_blanks": 1,
+      "ru_blanks": 1
+    }
+  },
+  "duplicates": [
+    {
+      "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+      "key": "StorableTooltip.Excellent",
+      "first_line": 44,
+      "first_value": "Отличное",
+      "duplicate_line": 56,
+      "duplicate_value": "УБРАТЬ ЭТОТ СТЕЙТ"
+    },
+    {
+      "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+      "key": "StorableTooltip.Good",
+      "first_line": 46,
+      "first_value": "Хорошее",
+      "duplicate_line": 57,
+      "duplicate_value": "В отличном состоянии"
+    },
+    {
+      "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+      "key": "StorableTooltip.Average",
+      "first_line": 40,
+      "first_value": "Среднее",
+      "duplicate_line": 58,
+      "duplicate_value": "На ладан дышит"
+    },
+    {
+      "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+      "key": "StorableTooltip.Bad",
+      "first_line": 41,
+      "first_value": "Плохое",
+      "duplicate_line": 59,
+      "duplicate_value": "ЗАМЕНИТЬ СТЕЙТ НА ДВА (см. редмайн)"
+    },
+    {
+      "file": "Pathologic_Data/StreamingAssets/Localizations/Russian.txt",
+      "key": "GameActionType.Weapon3",
+      "first_line": 613,
+      "first_value": "Холодное оружие",
+      "duplicate_line": 614,
+      "duplicate_value": "Фонарь"
+    }
+  ],
+  "invalid_lines": [],
+  "comment_lines": [
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 586,
+      "text": "// Используются для для заголовков окон и для тултипов"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 611,
+      "text": "// Используется для настроек сложности"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 664,
+      "text": "//Pingle Dmitry"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 696,
+      "text": "//Pingle Oleg"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 591,
+      "text": "// Используются для для заголовков окон и для тултипов"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 617,
+      "text": "// Используется для настроек сложности"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 668,
+      "text": "//Pingle Dmitry"
+    },
+    {
+      "set": "ui",
+      "group": "ui",
+      "line": 700,
+      "text": "//Pingle Oleg"
+    }
+  ]
+}

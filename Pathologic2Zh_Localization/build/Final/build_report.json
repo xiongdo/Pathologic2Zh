@@ -1,0 +1,51 @@
+{
+  "vm": {
+    "PathologicSandbox": {
+      "source": "Data/VirtualMachine/PathologicSandbox/Localizations/English.txt",
+      "output": "Pathologic2Zh_Localization/build/Final/VM/PathologicSandbox/ChineseSimplified.txt",
+      "lines": 21017,
+      "translated": 18964,
+      "retained_source": 2053,
+      "bytes": 1603756,
+      "sha256": "994355933e00e4b05fc5ab011a2a210443cff785fa63bdaa6a93d5ccfc88041f"
+    },
+    "MarbleNest": {
+      "source": "Data/VirtualMachine/MarbleNest/Localizations/English.txt",
+      "output": "Pathologic2Zh_Localization/build/Final/VM/MarbleNest/ChineseSimplified.txt",
+      "lines": 4217,
+      "translated": 2445,
+      "retained_source": 1772,
+      "bytes": 244446,
+      "sha256": "d864f3d86a606eb67302d444764d7a40e6c4d69a24fa6070c0737e85e7efa431"
+    },
+    "PathologicHaruspexIntro": {
+      "source": "Data/VirtualMachine/PathologicHaruspexIntro/Localizations/English.txt",
+      "output": "Pathologic2Zh_Localization/build/Final/VM/PathologicHaruspexIntro/ChineseSimplified.txt",
+      "lines": 535,
+      "translated": 280,
+      "retained_source": 255,
+      "bytes": 24816,
+      "sha256": "d26fbca69d6120410497a0ca01e893dc97e8a45d92c26dff1f66737a8990c72c"
+    },
+    "PathologicPlagueIntro": {
+      "source": "Data/VirtualMachine/PathologicPlagueIntro/Localizations/English.txt",
+      "output": "Pathologic2Zh_Localization/build/Final/VM/PathologicPlagueIntro/ChineseSimplified.txt",
+      "lines": 541,
+      "translated": 251,
+      "retained_source": 290,
+      "bytes": 24825,
+      "sha256": "546e3e3cbb96e9f7986e88c5a1a6b922b13b318ee9fbb523a4913fa2ece0be0d"
+    }
+  },
+  "subtitles": {
+    "source": "Pathologic_Data/StreamingAssets/Localizations/Subtitles_English.txt",
+    "output": "Pathologic2Zh_Localization/build/Final/Subtitles/Subtitles_ChineseSimplified.txt",
+    "lines": 3411,
+    "translated": 2480,
+    "retained_source": 931,
+    "bytes": 389773,
+    "sha256": "f4e2603649911a1928b771d6ed83b30d3fa97d48326beecd9b6564cdd985c070"
+  },
+  "vm_targets": 21940,
+  "subtitle_targets": 2480
+}
