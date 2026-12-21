@@ -71,21 +71,25 @@
 
 - 解包目录：`Pathologic2Zh_Install/`
 - 压缩包：`Pathologic2Zh_Localization/dist/Pathologic2Zh_Install.zip`
-  - 大小：6,848,252 字节
-  - SHA-256：`8151a2536abf7a2e5afea6bef9e7429058023734e3d701c1085405b16148ed1a`
+  - 大小：6,847,136 字节
+  - SHA-256：`55f1ad63c5c60892f33ab46035667bab789088ca10cc1bd10eaf2fee067775b3`
 - 面向普通用户的双击入口：`Pathologic2Zh_Install\install.cmd`（安装/更新后重装）与 `Pathologic2Zh_Install\restore.cmd`（回退）
-- 底层 PowerShell 脚本：`Pathologic2Zh_Install\apply.ps1` 与 `Pathologic2Zh_Install\restore.ps1`（保留给排查和高级用法）
-- 每次应用前自动备份到 `Pathologic2Zh_Install/backup/<timestamp>/`，并记录备份清单与新增文件清单。
+- 脚本实现：纯 Windows cmd（`install.cmd`、`restore.cmd`、`game_root.cmd`），不调用
+  PowerShell；中文 UI 标签通过 `labels/` 中的 UTF-8 / UTF-16LE 文本片段写入原文件，
+  保持原编码与换行类型。
+- 每次应用前自动备份到 `Pathologic2Zh_Install/backup/<备份文件夹名>/`，完整备份带
+  `.complete` 标记；`restore.cmd` 只自动选择完整备份。
 
-安装脚本已在隔离测试目录中完成以下测试：
+2026-12-21 的纯 cmd 版本在隔离目录中完成以下测试：
 
-1. 全新安装：复制 9 个 payload 文件、补齐 `winhttp_alt.dll`、合并文本/字幕语言列表、为英语/俄语/葡萄牙语 UI 添加中文标签。
-2. 重复安装：不会重复添加语言列表条目或 UI 标签。
-3. 模拟游戏更新后基线：恢复原始 `English.txt` 与三语言 `Languages.txt` 后重新安装，所有副本和语言选项均正确恢复。
-4. 回退：最近备份可恢复 16 个原有文件并移除新增文件；重复执行安装/回退后文件哈希一致。
-5. 安装后 payload 文件 SHA-256 校验全部通过，报告见 `Pathologic2Zh_Install/last_apply_report.json`。
-6. `install.cmd`：在游戏根目录内可直接识别父目录；把安装包复制到游戏根目录外后，可通过 Steam 注册表和 `libraryfolders.vdf` 自动定位到游戏目录并完成安装。
-7. `restore.cmd`：双击可恢复最近一次备份。
+1. 全新安装：复制 9 个 payload 文件并逐字节校验，补齐 `winhttp_alt.dll`，
+   合并 `Languages.txt` / `Subtitles.txt`，为英语、葡萄牙语（UTF-8）和俄语
+   （UTF-16LE）UI 文件追加“简体中文”标签。
+2. 重复安装：不会重复添加语言列表条目或 UI 标签，文件大小保持不变。
+3. 回退：最新完整备份可恢复本地化状态；指定首次安装前的备份可还原 6 个原始
+   文件并移除 10 个新增文件，文件与基线逐字节一致。
+4. 游戏路径包含空格与括号时安装通过。
+5. 游戏目录自动定位通过 Steam 注册表 / `libraryfolders.vdf` 验证。
 
 ## 7. 最终状态与验收
 
@@ -109,3 +113,4 @@
   `Pathologic2Zh_Localization/reports/screenshots/`。
 - 2026-12-20：安装包新增 `THIRD_PARTY_NOTICES.txt`（Noto Sans SC，SIL OFL 1.1）。
   payload 的 9 个文件未变；重新生成的压缩包与 `final_acceptance_check.py` 的结果已通过。
+- 2026-12-21：安装/回退入口改为纯 cmd（移除 PowerShell 脚本），并更新压缩包与校验值。

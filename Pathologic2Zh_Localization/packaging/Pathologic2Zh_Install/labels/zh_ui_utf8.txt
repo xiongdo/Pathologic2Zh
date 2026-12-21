@@ -1,0 +1,1 @@
+{UI.Menu.Main.Settings.Language.ChineseSimplified} 简体中文

@@ -98,6 +98,11 @@ def main() -> int:
             destination = PACKAGE_DIR / source.relative_to(PACKAGE_SRC)
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source, destination)
+        # Remove files that were replaced by the pure-cmd installer.
+        for obsolete in ("apply.ps1", "restore.ps1", "game_root.ps1"):
+            obsolete_path = PACKAGE_DIR / obsolete
+            if obsolete_path.exists():
+                obsolete_path.unlink()
         payload_existing = PACKAGE_DIR / "payload"
         if payload_existing.exists():
             shutil.rmtree(payload_existing)

@@ -65,9 +65,9 @@
     "mismatch": []
   },
   "zip": {
-    "size": 6848252,
-    "sha256": "8151a2536abf7a2e5afea6bef9e7429058023734e3d701c1085405b16148ed1a",
-    "entries": 17,
+    "size": 6847136,
+    "sha256": "55f1ad63c5c60892f33ab46035667bab789088ca10cc1bd10eaf2fee067775b3",
+    "entries": 19,
     "testzip": null
   },
   "language_lists": {

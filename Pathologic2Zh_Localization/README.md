@@ -12,10 +12,10 @@ repository root as `ROOT`. For a local rebuild, the game's `Pathologic_Data` and
 `Data` folders and the Unity font project must be available as directory
 junctions at the repository root:
 
-```powershell
-New-Item -ItemType Junction -Path .\Pathologic_Data -Target ..\Pathologic_Data
-New-Item -ItemType Junction -Path .\Data -Target ..\Data
-New-Item -ItemType Junction -Path .\TMPFont -Target ..\TMPFont
+```cmd
+mklink /J Pathologic_Data ..\Pathologic_Data
+mklink /J Data ..\Data
+mklink /J TMPFont ..\TMPFont
 ```
 
 Those junctions, the extracted source catalogs, `context/`, `work/`, installer
@@ -67,7 +67,7 @@ without re-extracting.
 
 Run from the repository root after creating the local junctions:
 
-```powershell
+```cmd
 python Pathologic2Zh_Localization\tools\extract_sources.py
 ```
 
@@ -78,7 +78,7 @@ The script is read-only with respect to the game's files.
 The translation targets live in `translations/ui`, `translations/vm`, and
 `translations/subtitles`. Final validation:
 
-```powershell
+```cmd
 python Pathologic2Zh_Localization\tools\validate_ui.py
 python Pathologic2Zh_Localization\tools\validate_translation_set.py vm --missing 1
 python Pathologic2Zh_Localization\tools\validate_translation_set.py subtitles --missing 1
@@ -86,7 +86,7 @@ python Pathologic2Zh_Localization\tools\validate_translation_set.py subtitles --
 
 Build the staged Chinese text files and the final character set:
 
-```powershell
+```cmd
 python Pathologic2Zh_Localization\tools\build_final_texts.py
 python Pathologic2Zh_Localization\tools\verify_final_texts.py
 python Pathologic2Zh_Localization\tools\build_final_charset.py
@@ -99,16 +99,16 @@ the local Unity project available through the `TMPFont` junction, and is staged 
 
 Assemble and zip the self-contained installer:
 
-```powershell
+```cmd
 python Pathologic2Zh_Localization\tools\build_install_package.py --refresh
 ```
 
 This updates the package at repository-root `Pathologic2Zh_Install` and writes
 `dist/Pathologic2Zh_Install.zip`. End users can double-click
 `Pathologic2Zh_Install\install.cmd` to install or re-apply after a game update,
-and `Pathologic2Zh_Install\restore.cmd` to restore the latest backup. The
-PowerShell scripts `apply.ps1` and `restore.ps1` remain available for advanced
-use. See the installer's own `README.md` for details.
+and `Pathologic2Zh_Install\restore.cmd` to restore the latest backup. Both are
+plain Windows `.cmd` scripts; no PowerShell is used. See the installer's own
+`README.md` for details.
 
 Current delivery counts: UI 694/694, VirtualMachine 21,940/21,940, subtitles
 2,480/2,480. Final font: 3,107 characters, 5 atlases, no missing glyphs.

@@ -4,12 +4,8 @@
 The source batch has one row per entry, in the desired order. This helper
 avoids retyping long IDs: it pairs each source id with one translation line.
 
-Example (PowerShell):
-  $t = @'
-  译文一
-  译文二
-  '@
-  $t | python tools/write_targets_in_order.py vm vm_items_004
+Example (stdin, one translation per line):
+  python tools/write_targets_in_order.py vm vm_items_004 < translations.txt
 """
 
 from __future__ import annotations

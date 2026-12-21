@@ -22,7 +22,7 @@ Pathologic 2 的非官方简体中文本地化项目，覆盖 **UI、对话与�
 4. 启动游戏，进入语言设置，将 **Text（文本）** 和 **Subtitles（字幕）** 选为 **简体中文**；**Voice（语音）** 保持 English 或 Russian。
 5. 安装或验证过游戏文件后，重新双击 `install.cmd` 即可重新应用。
 
-不需要安装 BepInEx。安装器不会修改存档、分辨率、按键或 `PlayerSettings.xml` 中的语言设置。更完整的安装、回退与 FAQ 见 [`Pathologic2Zh_Install/README.md`](Pathologic2Zh_Install/README.md)。
+不需要安装 BepInEx，也不需要 PowerShell。安装和回退都是纯 Windows `.cmd` 脚本，不需要修改 PowerShell 执行策略。安装器不会修改存档、分辨率、按键或 `PlayerSettings.xml` 中的语言设置。更完整的安装、回退与 FAQ 见 [`Pathologic2Zh_Install/README.md`](Pathologic2Zh_Install/README.md)。
 
 > 注意：本包包含自写的 `winhttp.dll` 启动加载器，部分杀毒软件/SmartScreen 可能误报。请核对下载来源与 SHA-256。它不能与使用 `winhttp.dll` 代理的 BepInEx / UnityDoorstop 加载器可靠共存；如之前装过其他汉化或 Mod，请先备份并通过 Steam 验证游戏文件完整性。
 
@@ -70,10 +70,10 @@ Pathologic2Zh/
 
 仓库应放在游戏根目录下（例如 `<steam>/steamapps/common/Pathologic/Pathologic2Zh/`）。在仓库根目录创建本地目录联接，然后运行工具：
 
-```powershell
-New-Item -ItemType Junction -Path .\Pathologic_Data -Target ..\Pathologic_Data
-New-Item -ItemType Junction -Path .\Data -Target ..\Data
-New-Item -ItemType Junction -Path .\TMPFont -Target ..\TMPFont
+```cmd
+mklink /J Pathologic_Data ..\Pathologic_Data
+mklink /J Data ..\Data
+mklink /J TMPFont ..\TMPFont
 
 python Pathologic2Zh_Localization\tools\extract_sources.py
 python Pathologic2Zh_Localization\tools\validate_ui.py
@@ -88,7 +88,7 @@ python Pathologic2Zh_Localization\tools\build_final_charset.py
 
 最后组装安装包（同时写入 `Pathologic2Zh_Install/` 和 `Pathologic2Zh_Localization/dist/`）：
 
-```powershell
+```cmd
 python Pathologic2Zh_Localization\tools\build_install_package.py --refresh
 ```
 
